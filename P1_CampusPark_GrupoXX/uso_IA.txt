@@ -9,7 +9,6 @@ Alcance de la asistencia:
   entrada de prueba.
 
 Trabajo y modificaciones realizados por el equipo:
-- [COMPLETAR: qué revisaron, qué cambiaron y qué partes explicará cada integrante]
-- [COMPLETAR: pruebas adicionales que ejecutaron por su cuenta]
+Revisión de la redacción e implementación de datos adecuados
 
 Todos los integrantes revisaron el código y están en condiciones de explicar cada función.
