@@ -1,21 +1,21 @@
 # CampusPark — Sistema de control de estacionamiento universitario
 
 **Programación II · Proyecto Integrador 01 · UNIVALLE**
-**Entrega:** lunes 30 de noviembre de 2026, 23:59 (UTC−4)
+**Entrega:** lunes 30 de noviembre de 2026
 
-**Integrantes (Grupo XX):**
-- _Nombre completo 1_
-- _Nombre completo 2_
-- _Nombre completo 3_
-
+**Integrantes:**
+- Roger Trujillo Cortina
+- Andrea Contreras Gallo
+- José Carlos Egüez Mariscal
+- Luis Adrián Mejia Contreras
+- Andrea Aracely Pérez Villagomez
 ---
 
 ## 1. Objetivo
 
-Programa de consola en C++20 que controla un estacionamiento de 2 a 4 pisos y 3 a 10 plazas por piso: registra ingresos y salidas, calcula tarifas por horas iniciadas, administra plazas en mantenimiento y genera reportes de ocupación, historial, ranking de cobros y cierre del día. Solo se usan fundamentos: entrada/salida, operadores, condicionales, ciclos, funciones, arreglos y matrices de tamaño fijo. **No** se usan `vector`, `list`, `map`, `set`, `stack`, `queue`, clases, punteros dinámicos ni bases de datos.
+Controlar un estacionamiento de 2 a 4 pisos y 3 a 10 plazas por piso: registrando ingresos y salidas, calculando tarifas por horas iniciadas, administrando plazas en mantenimiento y generando reportes de ocupación, historial, ranking de cobros y cierre del día. Solo se usan fundamentos: entrada/salida, operadores, condicionales, ciclos, funciones, arreglos y matrices de tamaño fijo. No se usaron `vector`, `list`, `map`, `set`, `stack`, `queue`, clases, punteros dinámicos ni bases de datos.
 
 ## 2. Compilación y ejecución
-
 ```bash
 g++ -std=c++20 -Wall -Wextra -pedantic main.cpp estacionamiento.cpp -o campuspark
 ./campuspark            # Windows: campuspark.exe

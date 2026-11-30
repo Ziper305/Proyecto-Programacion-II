@@ -1,4 +1,4 @@
-DECLARACIÓN DE USO DE INTELIGENCIA ARTIFICIAL — Alerta360 (Grupo XX)
+DECLARACIÓN DE USO DE INTELIGENCIA ARTIFICIAL — Alerta360
 
 Herramienta utilizada: Claude (Anthropic), asistente de IA.
 
@@ -7,6 +7,6 @@ Alcance de la asistencia:
 - Pruebas (entradas, script, pruebas unitarias), README.md e informe técnico.
 
 Trabajo y modificaciones realizados por el equipo:
-- [COMPLETAR: revisión, cambios realizados y qué estructuras defenderá cada integrante]
+Revisión y redacción de documentación, e integración de datos adecuados
 
 Todos los integrantes revisaron el código y pueden explicar las estructuras.

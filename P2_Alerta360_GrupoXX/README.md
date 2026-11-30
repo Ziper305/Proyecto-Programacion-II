@@ -1,7 +1,7 @@
 # Alerta360 — Centro inteligente de incidencias técnicas de campus
 
-**Programación II · Proyecto Integrador 02 · UNIVALLE** — Grupo XX
-Integrantes: _Nombre 1_, _Nombre 2_, _Nombre 3_
+**Programación II · Proyecto Integrador 02 · UNIVALLE**
+Integrantes: Roger Trujillo Cortina, Andrea Contreras Gallo, José Carlos Egüez Mariscal, Luis Adrian Mejia Contreras, Andrea Aracely Pérez Villagomez
 
 ## Compilación
 ```bash
