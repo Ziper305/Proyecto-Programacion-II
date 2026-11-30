@@ -1,0 +1,165 @@
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 101
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 1
+Descripcion (10-120 caracteres): Corte de energia en el Coliseo
+Zona (1-7): 3
+  [OK] Incidencia 101 RECIBIDA (secuencia 1, zona 3 Coliseo).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 102
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 2
+Descripcion (10-120 caracteres): Sin conexion de red en el Estadio
+Zona (1-7): 7
+  [OK] Incidencia 102 RECIBIDA (secuencia 2, zona 7 Estadio).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 103
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 3
+Descripcion (10-120 caracteres): Proyector danado en Laboratorios
+Zona (1-7): 2
+  [OK] Incidencia 103 RECIBIDA (secuencia 3, zona 2 Laboratorios).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 11
+
+--- 11 DIAGNOSTICO ---
+  BST: 3 nodos, altura 3. Inorden: 101 102 103
+  Consistencia de estructuras: OK
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 2
+
+--- 02 CLASIFICAR SIGUIENTE ---
+  ID 101 | RECIBIDA | tipo Energia | zona 3 (Coliseo) | gravedad 0 | sec 1
+    "Corte de energia en el Coliseo"
+Gravedad (1-5, 5 = mas urgente): 5
+  [OK] Incidencia 101 PENDIENTE con gravedad 5.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 2
+
+--- 02 CLASIFICAR SIGUIENTE ---
+  ID 102 | RECIBIDA | tipo Red | zona 7 (Estadio) | gravedad 0 | sec 2
+    "Sin conexion de red en el Estadio"
+Gravedad (1-5, 5 = mas urgente): 5
+  [OK] Incidencia 102 PENDIENTE con gravedad 5.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 2
+
+--- 02 CLASIFICAR SIGUIENTE ---
+  ID 103 | RECIBIDA | tipo Equipo | zona 2 (Laboratorios) | gravedad 0 | sec 3
+    "Proyector danado en Laboratorios"
+Gravedad (1-5, 5 = mas urgente): 3
+  [OK] Incidencia 103 PENDIENTE con gravedad 3.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 9
+
+--- 09 LISTADOS E INDICADORES ---
+  -- Lista en orden de ingreso (adelante) --
+  ID 101 | PENDIENTE | tipo Energia | zona 3 (Coliseo) | gravedad 5 | sec 1
+    "Corte de energia en el Coliseo"
+  ID 102 | PENDIENTE | tipo Red | zona 7 (Estadio) | gravedad 5 | sec 2
+    "Sin conexion de red en el Estadio"
+  ID 103 | PENDIENTE | tipo Equipo | zona 2 (Laboratorios) | gravedad 3 | sec 3
+    "Proyector danado en Laboratorios"
+  -- Lista en orden inverso (atras) --
+  ID 103 [PENDIENTE]
+  ID 102 [PENDIENTE]
+  ID 101 [PENDIENTE]
+  -- Conteo por estado --
+  RECIBIDA  : 0
+  PENDIENTE : 3
+  ASIGNADA  : 0
+  RESUELTA  : 0
+  CANCELADA : 0
+  Total: 3 | en cola: 0 | en heap: 3 | pila deshacer: 0
+  -- Proximos 5 del heap (sin modificarlo) --
+  1. ID 101  gravedad 5  sec 1  zona 3
+  2. ID 102  gravedad 5  sec 2  zona 7
+  3. ID 103  gravedad 3  sec 3  zona 2
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 0
+
+--- 00 SALIR ---
+  Liberacion de memoria:
+    Heap   : 3 referencias retiradas (arreglo liberado en el destructor)
+    Pila   : 0 nodos liberados
+    Cola   : 0 nodos liberados
+    BST    : 3 nodos liberados (sin borrar registros)
+    Lista  : 3 nodos/registros liberados

@@ -1,0 +1,92 @@
+=== CONFIGURACION INICIAL ===
+Cantidad de pisos (2-4): 3
+Plazas por piso (3-10): 4
+Estacionamiento configurado: 3 pisos x 4 plazas.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 7
+
+--- HISTORIAL DE SALIDAS ---
+  Historial vacio.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 8
+
+--- RANKING DE COBROS (Top 5) ---
+  Historial vacio: no hay cobros para ordenar.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 9
+
+--- CIERRE DEL DIA ---
+  Total recaudado : Bs 0
+  Salidas         : 0
+  Duracion media  : N/A (historial vacio)
+  Piso con mas salidas: N/A
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 6
+
+--- ESTADO DE OCUPACION ---
+  Plazas totales : 12
+  Libres         : 12
+  Ocupadas       : 0
+  Mantenimiento  : 0
+  Operativas     : 12
+  Ocupacion      : 0.00 %
+  Piso mas ocupado: 1 (0 ocupadas)
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 0
+
+Programa terminado. Vehiculos activos: 0 | Salidas registradas: 0

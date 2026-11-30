@@ -1,0 +1,48 @@
+=== CONFIGURACION INICIAL ===
+Cantidad de pisos (2-4): 1
+  [ERROR] Valor fuera de rango (2 a 4).
+Cantidad de pisos (2-4): 5
+  [ERROR] Valor fuera de rango (2 a 4).
+Cantidad de pisos (2-4): abc
+  [ERROR] Valor: 'abc' no es un numero entero.
+Cantidad de pisos (2-4): 3
+Plazas por piso (3-10): 2
+  [ERROR] Valor fuera de rango (3 a 10).
+Plazas por piso (3-10): 11
+  [ERROR] Valor fuera de rango (3 a 10).
+Plazas por piso (3-10): 4
+Estacionamiento configurado: 3 pisos x 4 plazas.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 1
+
+=== MAPA DEL ESTACIONAMIENTO ===  (L=libre  O=ocupada  M=mantenimiento)
+            1   2   3   4
+ Piso 1:    L   L   L   L   | L=4 O=0 M=0
+ Piso 2:    L   L   L   L   | L=4 O=0 M=0
+ Piso 3:    L   L   L   L   | L=4 O=0 M=0
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 0
+
+Programa terminado. Vehiculos activos: 0 | Salidas registradas: 0

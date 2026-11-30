@@ -1,0 +1,31 @@
+1
+101
+1
+Corte de energia en el Coliseo
+3
+1
+102
+2
+Sin conexion de red en el Estadio
+7
+1
+103
+3
+Proyector danado en Laboratorios
+2
+2
+5
+2
+5
+2
+3
+3
+103
+5
+4
+11
+5
+8
+101
+9
+0

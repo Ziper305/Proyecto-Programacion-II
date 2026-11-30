@@ -1,0 +1,488 @@
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 10
+
+--- 10 GESTIONAR RUTAS ---
+  1 Mostrar conexiones y matriz
+  2 Modificar costo de una via existente
+  3 Cerrar via
+  4 Restaurar/crear via
+  5 Consultar ruta minima desde la base
+Opcion: 5
+Zona destino (0-7): 0
+  Ruta minima 0 -> 0: 0  costo 0 min
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 10
+
+--- 10 GESTIONAR RUTAS ---
+  1 Mostrar conexiones y matriz
+  2 Modificar costo de una via existente
+  3 Cerrar via
+  4 Restaurar/crear via
+  5 Consultar ruta minima desde la base
+Opcion: 3
+Nodo A (0-7): 5
+Nodo B (0-7): 7
+  [OK] Via 5-7 cerrada.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 10
+
+--- 10 GESTIONAR RUTAS ---
+  1 Mostrar conexiones y matriz
+  2 Modificar costo de una via existente
+  3 Cerrar via
+  4 Restaurar/crear via
+  5 Consultar ruta minima desde la base
+Opcion: 3
+Nodo A (0-7): 6
+Nodo B (0-7): 7
+  [OK] Via 6-7 cerrada.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 10
+
+--- 10 GESTIONAR RUTAS ---
+  1 Mostrar conexiones y matriz
+  2 Modificar costo de una via existente
+  3 Cerrar via
+  4 Restaurar/crear via
+  5 Consultar ruta minima desde la base
+Opcion: 5
+Zona destino (0-7): 7
+  Zona 7 inalcanzable o invalida.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 10
+
+--- 10 GESTIONAR RUTAS ---
+  1 Mostrar conexiones y matriz
+  2 Modificar costo de una via existente
+  3 Cerrar via
+  4 Restaurar/crear via
+  5 Consultar ruta minima desde la base
+Opcion: 1
+  Conexiones activas (no dirigidas):
+    0 - 1 :  4 min   (Central de soporte - Biblioteca)
+    0 - 2 :  2 min   (Central de soporte - Laboratorios)
+    1 - 2 :  1 min   (Biblioteca - Laboratorios)
+    1 - 3 :  5 min   (Biblioteca - Coliseo)
+    2 - 3 :  8 min   (Laboratorios - Coliseo)
+    2 - 4 : 10 min   (Laboratorios - Residencias)
+    3 - 4 :  2 min   (Coliseo - Residencias)
+    3 - 5 :  6 min   (Coliseo - Cafeteria)
+    4 - 5 :  3 min   (Residencias - Cafeteria)
+    4 - 6 :  1 min   (Residencias - Centro de salud)
+  Matriz de adyacencia (-1 = sin via):
+         0   1   2   3   4   5   6   7
+    0    0   4   2  -1  -1  -1  -1  -1
+    1    4   0   1   5  -1  -1  -1  -1
+    2    2   1   0   8  10  -1  -1  -1
+    3   -1   5   8   0   2   6  -1  -1
+    4   -1  -1  10   2   0   3   1  -1
+    5   -1  -1  -1   6   3   0  -1  -1
+    6   -1  -1  -1  -1   1  -1   0  -1
+    7   -1  -1  -1  -1  -1  -1  -1   0
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 301
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 2
+Descripcion (10-120 caracteres): Antena caida en el Estadio
+Zona (1-7): 7
+  [OK] Incidencia 301 RECIBIDA (secuencia 1, zona 7 Estadio).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 2
+
+--- 02 CLASIFICAR SIGUIENTE ---
+  ID 301 | RECIBIDA | tipo Red | zona 7 (Estadio) | gravedad 0 | sec 1
+    "Antena caida en el Estadio"
+Gravedad (1-5, 5 = mas urgente): 4
+  [OK] Incidencia 301 PENDIENTE con gravedad 4.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 5
+
+--- 05 ASIGNAR SIGUIENTE ---
+  [RECHAZADO] Asignacion rechazada: la zona 7 (Estadio) es inalcanzable desde la base. La incidencia 301 permanece PENDIENTE.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 9
+
+--- 09 LISTADOS E INDICADORES ---
+  -- Lista en orden de ingreso (adelante) --
+  ID 301 | PENDIENTE | tipo Red | zona 7 (Estadio) | gravedad 4 | sec 1
+    "Antena caida en el Estadio"
+  -- Lista en orden inverso (atras) --
+  ID 301 [PENDIENTE]
+  -- Conteo por estado --
+  RECIBIDA  : 0
+  PENDIENTE : 1
+  ASIGNADA  : 0
+  RESUELTA  : 0
+  CANCELADA : 0
+  Total: 1 | en cola: 0 | en heap: 1 | pila deshacer: 0
+  -- Proximos 5 del heap (sin modificarlo) --
+  1. ID 301  gravedad 4  sec 1  zona 7
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 10
+
+--- 10 GESTIONAR RUTAS ---
+  1 Mostrar conexiones y matriz
+  2 Modificar costo de una via existente
+  3 Cerrar via
+  4 Restaurar/crear via
+  5 Consultar ruta minima desde la base
+Opcion: 2
+Nodo A (0-7): 1
+Nodo B (0-7): 2
+Nuevo costo (>0): 0
+  [RECHAZADO] El costo debe ser positivo.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 10
+
+--- 10 GESTIONAR RUTAS ---
+  1 Mostrar conexiones y matriz
+  2 Modificar costo de una via existente
+  3 Cerrar via
+  4 Restaurar/crear via
+  5 Consultar ruta minima desde la base
+Opcion: 2
+Nodo A (0-7): 1
+Nodo B (0-7): 2
+Nuevo costo (>0): -3
+  [RECHAZADO] El costo debe ser positivo.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 10
+
+--- 10 GESTIONAR RUTAS ---
+  1 Mostrar conexiones y matriz
+  2 Modificar costo de una via existente
+  3 Cerrar via
+  4 Restaurar/crear via
+  5 Consultar ruta minima desde la base
+Opcion: 4
+Nodo A (0-7): 0
+Nodo B (0-7): 0
+Costo (>0): 5
+  [RECHAZADO] Nodos invalidos o costo no positivo.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 10
+
+--- 10 GESTIONAR RUTAS ---
+  1 Mostrar conexiones y matriz
+  2 Modificar costo de una via existente
+  3 Cerrar via
+  4 Restaurar/crear via
+  5 Consultar ruta minima desde la base
+Opcion: 4
+Nodo A (0-7): 1
+Nodo B (0-7): 2
+Costo (>0): 3
+  [RECHAZADO] La via ya esta abierta; use la opcion 2.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 302
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 1
+Descripcion (10-120 caracteres): corto
+Zona (1-7): 3
+  [RECHAZADO] La descripcion debe tener de 10 a 120 caracteres (tiene 5).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 303
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 1
+Descripcion (10-120 caracteres): Descripcion valida pero zona base
+Zona (1-7): 0
+  [RECHAZADO] Zona invalida: debe estar entre 1 y 7 (0 es la base).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 304
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 1
+Descripcion (10-120 caracteres): Descripcion valida pero zona 8
+Zona (1-7): 8
+  [RECHAZADO] Zona invalida: debe estar entre 1 y 7 (0 es la base).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 301
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 1
+Descripcion (10-120 caracteres): ID repetido para probar
+Zona (1-7): 3
+  [RECHAZADO] Ya existe una incidencia con ID 301.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): -5
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 1
+Descripcion (10-120 caracteres): ID negativo para probar
+Zona (1-7): 3
+  [RECHAZADO] El ID debe ser positivo.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 305
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 9
+Descripcion (10-120 caracteres): Tipo fuera de rango
+Zona (1-7): 3
+  [RECHAZADO] Tipo invalido (1-6).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 306
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 1
+Descripcion (10-120 caracteres): Gravedad fuera de rango
+Zona (1-7): 3
+  [OK] Incidencia 306 RECIBIDA (secuencia 2, zona 3 Coliseo).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 2
+
+--- 02 CLASIFICAR SIGUIENTE ---
+  ID 306 | RECIBIDA | tipo Energia | zona 3 (Coliseo) | gravedad 0 | sec 2
+    "Gravedad fuera de rango"
+Gravedad (1-5, 5 = mas urgente): 9
+  [RECHAZADO] Gravedad invalida (1-5). La incidencia 306 sigue en la cola.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 9
+
+--- 09 LISTADOS E INDICADORES ---
+  -- Lista en orden de ingreso (adelante) --
+  ID 301 | PENDIENTE | tipo Red | zona 7 (Estadio) | gravedad 4 | sec 1
+    "Antena caida en el Estadio"
+  ID 306 | RECIBIDA | tipo Energia | zona 3 (Coliseo) | gravedad 0 | sec 2
+    "Gravedad fuera de rango"
+  -- Lista en orden inverso (atras) --
+  ID 306 [RECIBIDA]
+  ID 301 [PENDIENTE]
+  -- Conteo por estado --
+  RECIBIDA  : 1
+  PENDIENTE : 1
+  ASIGNADA  : 0
+  RESUELTA  : 0
+  CANCELADA : 0
+  Total: 2 | en cola: 1 | en heap: 1 | pila deshacer: 0
+  -- Proximos 5 del heap (sin modificarlo) --
+  1. ID 301  gravedad 4  sec 1  zona 7
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: abc
+  [ERROR] 'abc' no es un entero.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 11
+
+--- 11 DIAGNOSTICO ---
+  BST: 2 nodos, altura 2. Inorden: 301 306
+  Consistencia de estructuras: OK
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 0
+
+--- 00 SALIR ---
+  Liberacion de memoria:
+    Heap   : 1 referencias retiradas (arreglo liberado en el destructor)
+    Pila   : 0 nodos liberados
+    Cola   : 1 nodos liberados
+    BST    : 2 nodos liberados (sin borrar registros)
+    Lista  : 2 nodos/registros liberados

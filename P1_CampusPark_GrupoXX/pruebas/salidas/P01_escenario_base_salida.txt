@@ -1,0 +1,271 @@
+=== CONFIGURACION INICIAL ===
+Cantidad de pisos (2-4): 2
+Plazas por piso (3-10): 3
+Estacionamiento configurado: 2 pisos x 3 plazas.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: ABC123
+Piso (1-2): 1
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 08:00
+  [OK] ABC123 ingreso al piso 1, plaza 1 a las 08:00.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: XYZ777
+Piso (1-2): 2
+Plaza (1-3): 3
+Hora de ingreso (HH:MM): 08:15
+  [OK] XYZ777 ingreso al piso 2, plaza 3 a las 08:15.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: abc123
+Piso (1-2): 1
+Plaza (1-3): 2
+Hora de ingreso (HH:MM): 08:20
+  [RECHAZADO] La placa ABC123 ya esta activa en piso 1, plaza 1. Matriz sin cambios.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 1
+
+=== MAPA DEL ESTACIONAMIENTO ===  (L=libre  O=ocupada  M=mantenimiento)
+            1   2   3
+ Piso 1:    O   L   L   | L=2 O=1 M=0
+ Piso 2:    L   L   O   | L=2 O=1 M=0
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: NEW111
+Piso (1-2): 1
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 08:25
+  [RECHAZADO] La plaza (1,1) esta ocupada.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: XYZ777
+Hora de salida (HH:MM): 08:45
+  [OK] Salida de XYZ777 (piso 2, plaza 3)
+       Ingreso 08:15  Salida 08:45  Duracion 30 min
+       Horas cobradas: 1  -> Total: Bs 5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: ABC123
+Hora de salida (HH:MM): 09:10
+  [OK] Salida de ABC123 (piso 1, plaza 1)
+       Ingreso 08:00  Salida 09:10  Duracion 70 min
+       Horas cobradas: 2  -> Total: Bs 8
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 5
+
+--- ADMINISTRAR MANTENIMIENTO ---
+Piso (1-2): 1
+Plaza (1-3): 2
+  [OK] Plaza (1,2) en MANTENIMIENTO.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: QWE555
+Piso (1-2): 1
+Plaza (1-3): 2
+Hora de ingreso (HH:MM): 09:30
+  [RECHAZADO] La plaza (1,2) esta en mantenimiento.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 6
+
+--- ESTADO DE OCUPACION ---
+  Plazas totales : 6
+  Libres         : 5
+  Ocupadas       : 0
+  Mantenimiento  : 1
+  Operativas     : 5
+  Ocupacion      : 0.00 %
+  Piso mas ocupado: 1 (0 ocupadas)
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 9
+
+--- CIERRE DEL DIA ---
+  Total recaudado : Bs 13
+  Salidas         : 2
+  Duracion media  : 50.0 min
+  Piso con mas salidas: 1 (1 salidas)
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 8
+
+--- RANKING DE COBROS (Top 5) ---
+  1. ABC123     piso 1 plaza 1  Bs 8
+  2. XYZ777     piso 2 plaza 3  Bs 5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 1
+
+=== MAPA DEL ESTACIONAMIENTO ===  (L=libre  O=ocupada  M=mantenimiento)
+            1   2   3
+ Piso 1:    L   M   L   | L=2 O=0 M=1
+ Piso 2:    L   L   L   | L=3 O=0 M=0
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 0
+
+Programa terminado. Vehiculos activos: 0 | Salidas registradas: 2

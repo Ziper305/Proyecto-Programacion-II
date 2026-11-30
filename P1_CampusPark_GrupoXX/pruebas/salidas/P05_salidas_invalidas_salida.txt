@@ -1,0 +1,164 @@
+=== CONFIGURACION INICIAL ===
+Cantidad de pisos (2-4): 2
+Plazas por piso (3-10): 3
+Estacionamiento configurado: 2 pisos x 3 plazas.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: NOEXIS1
+Hora de salida (HH:MM): 10:00
+  [RECHAZADO] No hay un vehiculo activo con placa NOEXIS1 (salida sin ingreso previo).
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: CAR001
+Piso (1-2): 1
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 10:00
+  [OK] CAR001 ingreso al piso 1, plaza 1 a las 10:00.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: CAR001
+Hora de salida (HH:MM): 10:00
+  [RECHAZADO] La salida (10:00) debe ser posterior al ingreso (10:00).
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: CAR001
+Hora de salida (HH:MM): 09:59
+  [RECHAZADO] La salida (09:59) debe ser posterior al ingreso (10:00).
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 4
+
+--- BUSCAR VEHICULO ---
+Placa: car001
+  CAR001 -> piso 1, plaza 1, ingreso 10:00
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 4
+
+--- BUSCAR VEHICULO ---
+Placa: ZZZ999
+  No existe un vehiculo activo con placa 'ZZZ999'.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: car001
+Hora de salida (HH:MM): 10:01
+  [OK] Salida de CAR001 (piso 1, plaza 1)
+       Ingreso 10:00  Salida 10:01  Duracion 1 min
+       Horas cobradas: 1  -> Total: Bs 5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 7
+
+--- HISTORIAL DE SALIDAS ---
+  #   Placa     Piso Plaza Ingreso Salida  Min  Bs
+  1   CAR001       1     1  10:00  10:01    1   5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 0
+
+Programa terminado. Vehiculos activos: 0 | Salidas registradas: 1

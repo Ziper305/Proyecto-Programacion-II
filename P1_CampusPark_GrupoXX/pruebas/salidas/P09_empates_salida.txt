@@ -1,0 +1,198 @@
+=== CONFIGURACION INICIAL ===
+Cantidad de pisos (2-4): 3
+Plazas por piso (3-10): 3
+Estacionamiento configurado: 3 pisos x 3 plazas.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA001
+Piso (1-3): 1
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 08:00
+  [OK] AAA001 ingreso al piso 1, plaza 1 a las 08:00.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: BBB002
+Piso (1-3): 2
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 08:00
+  [OK] BBB002 ingreso al piso 2, plaza 1 a las 08:00.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: CCC003
+Piso (1-3): 3
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 08:00
+  [OK] CCC003 ingreso al piso 3, plaza 1 a las 08:00.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 6
+
+--- ESTADO DE OCUPACION ---
+  Plazas totales : 9
+  Libres         : 6
+  Ocupadas       : 3
+  Mantenimiento  : 0
+  Operativas     : 9
+  Ocupacion      : 33.33 %
+  Piso mas ocupado: 1 (1 ocupadas)
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: AAA001
+Hora de salida (HH:MM): 08:30
+  [OK] Salida de AAA001 (piso 1, plaza 1)
+       Ingreso 08:00  Salida 08:30  Duracion 30 min
+       Horas cobradas: 1  -> Total: Bs 5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: BBB002
+Hora de salida (HH:MM): 08:40
+  [OK] Salida de BBB002 (piso 2, plaza 1)
+       Ingreso 08:00  Salida 08:40  Duracion 40 min
+       Horas cobradas: 1  -> Total: Bs 5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: CCC003
+Hora de salida (HH:MM): 09:01
+  [OK] Salida de CCC003 (piso 3, plaza 1)
+       Ingreso 08:00  Salida 09:01  Duracion 61 min
+       Horas cobradas: 2  -> Total: Bs 8
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 8
+
+--- RANKING DE COBROS (Top 5) ---
+  1. CCC003     piso 3 plaza 1  Bs 8
+  2. AAA001     piso 1 plaza 1  Bs 5
+  3. BBB002     piso 2 plaza 1  Bs 5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 9
+
+--- CIERRE DEL DIA ---
+  Total recaudado : Bs 18
+  Salidas         : 3
+  Duracion media  : 43.7 min
+  Piso con mas salidas: 1 (1 salidas)
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 0
+
+Programa terminado. Vehiculos activos: 0 | Salidas registradas: 3

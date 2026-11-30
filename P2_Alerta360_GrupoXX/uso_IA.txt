@@ -1,0 +1,12 @@
+DECLARACIÓN DE USO DE INTELIGENCIA ARTIFICIAL — Alerta360 (Grupo XX)
+
+Herramienta utilizada: Claude (Anthropic), asistente de IA.
+
+Alcance de la asistencia:
+- Primera versión del código fuente (todas las clases .h/.cpp y el menú).
+- Pruebas (entradas, script, pruebas unitarias), README.md e informe técnico.
+
+Trabajo y modificaciones realizados por el equipo:
+- [COMPLETAR: revisión, cambios realizados y qué estructuras defenderá cada integrante]
+
+Todos los integrantes revisaron el código y pueden explicar las estructuras.

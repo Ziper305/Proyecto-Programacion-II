@@ -1,0 +1,487 @@
+=== CONFIGURACION INICIAL ===
+Cantidad de pisos (2-4): 2
+Plazas por piso (3-10): 3
+Estacionamiento configurado: 2 pisos x 3 plazas.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA001
+Piso (1-2): 1
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 08:00
+  [OK] AAA001 ingreso al piso 1, plaza 1 a las 08:00.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA002
+Piso (1-2): 1
+Plaza (1-3): 2
+Hora de ingreso (HH:MM): 08:00
+  [OK] AAA002 ingreso al piso 1, plaza 2 a las 08:00.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA003
+Piso (1-2): 1
+Plaza (1-3): 3
+Hora de ingreso (HH:MM): 08:00
+  [OK] AAA003 ingreso al piso 1, plaza 3 a las 08:00.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA004
+Piso (1-2): 2
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 08:00
+  [OK] AAA004 ingreso al piso 2, plaza 1 a las 08:00.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA005
+Piso (1-2): 2
+Plaza (1-3): 2
+Hora de ingreso (HH:MM): 08:00
+  [OK] AAA005 ingreso al piso 2, plaza 2 a las 08:00.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA006
+Piso (1-2): 2
+Plaza (1-3): 3
+Hora de ingreso (HH:MM): 08:00
+  [OK] AAA006 ingreso al piso 2, plaza 3 a las 08:00.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 1
+
+=== MAPA DEL ESTACIONAMIENTO ===  (L=libre  O=ocupada  M=mantenimiento)
+            1   2   3
+ Piso 1:    O   O   O   | L=0 O=3 M=0
+ Piso 2:    O   O   O   | L=0 O=3 M=0
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 6
+
+--- ESTADO DE OCUPACION ---
+  Plazas totales : 6
+  Libres         : 0
+  Ocupadas       : 6
+  Mantenimiento  : 0
+  Operativas     : 6
+  Ocupacion      : 100.00 %
+  Piso mas ocupado: 1 (3 ocupadas)
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA007
+Piso (1-2): 1
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 08:00
+  [RECHAZADO] La plaza (1,1) esta ocupada.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: AAA001
+Hora de salida (HH:MM): 09:00
+  [OK] Salida de AAA001 (piso 1, plaza 1)
+       Ingreso 08:00  Salida 09:00  Duracion 60 min
+       Horas cobradas: 1  -> Total: Bs 5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: AAA002
+Hora de salida (HH:MM): 09:00
+  [OK] Salida de AAA002 (piso 1, plaza 2)
+       Ingreso 08:00  Salida 09:00  Duracion 60 min
+       Horas cobradas: 1  -> Total: Bs 5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: AAA003
+Hora de salida (HH:MM): 09:00
+  [OK] Salida de AAA003 (piso 1, plaza 3)
+       Ingreso 08:00  Salida 09:00  Duracion 60 min
+       Horas cobradas: 1  -> Total: Bs 5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: AAA004
+Hora de salida (HH:MM): 09:00
+  [OK] Salida de AAA004 (piso 2, plaza 1)
+       Ingreso 08:00  Salida 09:00  Duracion 60 min
+       Horas cobradas: 1  -> Total: Bs 5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: AAA005
+Hora de salida (HH:MM): 09:00
+  [OK] Salida de AAA005 (piso 2, plaza 2)
+       Ingreso 08:00  Salida 09:00  Duracion 60 min
+       Horas cobradas: 1  -> Total: Bs 5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 3
+
+--- REGISTRAR SALIDA ---
+Placa: AAA006
+Hora de salida (HH:MM): 09:00
+  [OK] Salida de AAA006 (piso 2, plaza 3)
+       Ingreso 08:00  Salida 09:00  Duracion 60 min
+       Horas cobradas: 1  -> Total: Bs 5
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 5
+
+--- ADMINISTRAR MANTENIMIENTO ---
+Piso (1-2): 1
+Plaza (1-3): 1
+  [OK] Plaza (1,1) en MANTENIMIENTO.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 5
+
+--- ADMINISTRAR MANTENIMIENTO ---
+Piso (1-2): 1
+Plaza (1-3): 2
+  [OK] Plaza (1,2) en MANTENIMIENTO.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 5
+
+--- ADMINISTRAR MANTENIMIENTO ---
+Piso (1-2): 1
+Plaza (1-3): 3
+  [OK] Plaza (1,3) en MANTENIMIENTO.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 5
+
+--- ADMINISTRAR MANTENIMIENTO ---
+Piso (1-2): 2
+Plaza (1-3): 1
+  [OK] Plaza (2,1) en MANTENIMIENTO.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 5
+
+--- ADMINISTRAR MANTENIMIENTO ---
+Piso (1-2): 2
+Plaza (1-3): 2
+  [OK] Plaza (2,2) en MANTENIMIENTO.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 5
+
+--- ADMINISTRAR MANTENIMIENTO ---
+Piso (1-2): 2
+Plaza (1-3): 3
+  [OK] Plaza (2,3) en MANTENIMIENTO.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 1
+
+=== MAPA DEL ESTACIONAMIENTO ===  (L=libre  O=ocupada  M=mantenimiento)
+            1   2   3
+ Piso 1:    M   M   M   | L=0 O=0 M=3
+ Piso 2:    M   M   M   | L=0 O=0 M=3
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 6
+
+--- ESTADO DE OCUPACION ---
+  Plazas totales : 6
+  Libres         : 0
+  Ocupadas       : 0
+  Mantenimiento  : 6
+  Operativas     : 0
+  Ocupacion      : N/A
+  Piso mas ocupado: 1 (0 ocupadas)
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA009
+Piso (1-2): 1
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 10:00
+  [RECHAZADO] La plaza (1,1) esta en mantenimiento.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 0
+
+Programa terminado. Vehiculos activos: 0 | Salidas registradas: 6

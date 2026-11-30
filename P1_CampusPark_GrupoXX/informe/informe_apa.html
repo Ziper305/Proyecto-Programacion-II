@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Informe CampusPark</title><style>
+@page{size:letter;margin:1in}
+body{font-family:"Times New Roman","Liberation Serif",Times,serif;font-size:12pt;line-height:2;color:#000}
+p{text-indent:0.5in;margin:0}
+h1,h2,h3{font-size:12pt;margin:0;line-height:2;page-break-after:avoid}
+h2{text-align:center;font-weight:bold;border:none;color:#000}
+h3{text-align:left;font-weight:bold;color:#000}
+table{border-collapse:collapse;width:100%;margin:0 0 12pt;font-size:10.5pt;line-height:1.25;page-break-inside:avoid}
+th{border-top:1px solid #000;border-bottom:1px solid #000;text-align:left;padding:3px 5px;font-weight:bold;background:none;color:#000}
+td{border:none;padding:3px 5px;vertical-align:top;background:none!important}
+tr:last-child td{border-bottom:1px solid #000}
+.tnum{font-weight:bold;margin-top:6pt;text-indent:0} .ttit{font-style:italic;text-indent:0;margin-bottom:4pt;line-height:1.5}
+code,pre{font-family:"Courier New","Liberation Mono",monospace;font-size:10pt}
+pre{border:none;background:none;padding:0 0 0 0.5in;white-space:pre-wrap;line-height:1.4;page-break-inside:avoid;margin:0 0 12pt}
+.portada{text-align:center;page-break-after:always;padding-top:2.2in}
+.portada p{text-indent:0}
+.fig{page-break-inside:avoid;margin:6pt 0 12pt}
+.fig svg{width:auto;max-width:100%;height:5in;display:block;margin:0 auto}
+.nota{text-indent:0;font-size:12pt;line-height:2}
+ul{margin:0;padding-left:0.75in} li{margin:0}
+.ref p{text-indent:-0.5in;padding-left:0.5in}
+.np{page-break-before:always}
+</style></head><body>
+<div class="portada">
+<p><b>CampusPark: Sistema de Control de Estacionamiento Universitario</b></p><p>&nbsp;</p>
+<p>[Nombre del Integrante 1], [Nombre del Integrante 2] y [Nombre del Integrante 3]</p>
+<p>Facultad de Ingeniería, Universidad Privada del Valle (UNIVALLE)</p>
+<p>Programación II: Proyecto Integrador 01 (Grupo XX)</p>
+<p>[Nombre del Docente]</p><p>30 de noviembre de 2026</p></div>
+<h2>CampusPark: Sistema de Control de Estacionamiento Universitario</h2>
+<h2>Contexto y Objetivo</h2>
+<p>La universidad cuenta con un estacionamiento de varios pisos y necesita saber en todo momento qué plazas están libres, ocupadas o fuera de servicio. También debe registrar el ingreso de los vehículos, cobrar al salir y generar un resumen del día. CampusPark resuelve este problema con un programa de consola en C++20 que trabaja durante un único día de operación y no guarda datos al cerrar.</p>
+<p>El objetivo fue construir una solución modular que use únicamente los fundamentos vistos en clase: entrada y salida, operadores, condicionales, ciclos, funciones, arreglos y matrices de tamaño fijo. Por indicación de la consigna no se usaron <code>vector</code>, <code>list</code>, <code>map</code>, <code>set</code>, <code>stack</code>, <code>queue</code>, clases, punteros dinámicos ni bases de datos.</p>
+<h2>Alcance y Reglas del Negocio</h2>
+<p>Al iniciar, el operador elige entre 2 y 4 pisos y entre 3 y 10 plazas por piso; los índices visibles comienzan en 1. Las placas tienen de 5 a 8 caracteres alfanuméricos, se comparan sin distinguir mayúsculas y no pueden repetirse entre los vehículos activos. Las horas se ingresan en formato HH:MM entre 00:00 y 23:59 y la salida debe ser posterior al ingreso dentro del mismo día.</p>
+<p>La tarifa cobra Bs 5 por la primera hora iniciada y Bs 3 por cada hora adicional iniciada. Las horas cobradas se obtienen con la división entera (duración + 59) / 60. Por último, la regla de capacidad impide aceptar ingresos cuando la suma de salidas registradas y vehículos estacionados llega a 500, pero permite procesar las salidas pendientes.</p>
+<div style="page-break-inside:avoid"><p class="tnum">Tabla 1</p><p class="ttit">Verificación de la Fórmula de Tarifa</p><table><tr><th>Entrada</th><th>Salida</th><th>Duración</th><th>(duración + 59) / 60</th><th>Horas</th><th>Total</th></tr><tr><td>08:00</td><td>08:30</td><td>30 min</td><td>89 / 60</td><td>1</td><td>Bs 5</td></tr><tr><td>08:00</td><td>09:00</td><td>60 min</td><td>119 / 60</td><td>1</td><td>Bs 5</td></tr><tr><td>08:00</td><td>09:01</td><td>61 min</td><td>120 / 60</td><td>2</td><td>Bs 8</td></tr><tr><td>08:00</td><td>10:01</td><td>121 min</td><td>180 / 60</td><td>3</td><td>Bs 11</td></tr></table></div>
+<h2>Diseño de los Datos</h2>
+<p>Todas las estructuras se declaran en <code>main</code> con el tamaño máximo y se pasan a las funciones como parámetros, por lo que no existen variables globales. Las funciones recorren únicamente las dimensiones activas elegidas al iniciar, de modo que nunca se accede fuera de los límites de los arreglos.</p>
+<div style="page-break-inside:avoid"><p class="tnum">Tabla 2</p><p class="ttit">Matrices y Arreglos del Sistema</p><table><tr><th>Dato</th><th>Tipo</th><th>Interpretación</th></tr><tr><td><code>estado[4][10]</code></td><td>int</td><td>0 libre, 1 ocupada, 2 mantenimiento</td></tr><tr><td><code>placaActiva[4][10]</code></td><td>string</td><td>Placa del vehículo; vacía si no hay vehículo</td></tr><tr><td><code>entradaMin[4][10]</code></td><td>int</td><td>Minuto de ingreso desde las 00:00; −1 si no hay vehículo</td></tr><tr><td><code>histPlaca, histPiso, histPlaza[500]</code></td><td>string / int</td><td>Ubicación de cada salida registrada</td></tr><tr><td><code>histEntrada, histSalida, histDuracion, histCobro[500]</code></td><td>int</td><td>Tiempos, duración y cobro de cada salida</td></tr><tr><td><code>pisos, plazas</code></td><td>int</td><td>Dimensiones activas</td></tr><tr><td><code>nActivos, nSalidas</code></td><td>int</td><td>Vehículos estacionados y registros del historial</td></tr></table></div>
+<p>El historial usa arreglos paralelos: la posición <i>i</i> de los siete arreglos describe la misma salida, y <code>nSalidas</code> indica cuántas posiciones son válidas. Los registros se agregan al final y nunca se modifican, así que el orden original se conserva.</p>
+<div class="fig" style="height:auto"><p class="tnum">Figura 1</p><p class="ttit">Representación de la Matriz de Estado en el Escenario Base</p>
+<pre>            Plaza 1   Plaza 2   Plaza 3
+  Piso 1:      O         L         L        L = libre
+  Piso 2:      L         L         O        O = ocupada
+                                            M = mantenimiento
+  estado      = { {1,0,0}, {0,0,1} }
+  placaActiva = { {"ABC123","",""}, {"","","XYZ777"} }
+  entradaMin  = { {480,-1,-1}, {-1,-1,495} }</pre>
+<p class="nota"><i>Nota.</i> Estado después de registrar ABC123 en (1,1) a las 08:00 y XYZ777 en (2,3) a las 08:15. Elaboración propia.</p></div>
+<h2>Invariantes</h2>
+<p>El programa mantiene cuatro reglas en todo momento. Primero, una plaza ocupada siempre tiene placa y hora de ingreso. Segundo, una plaza libre o en mantenimiento no tiene placa activa y su hora es −1. Tercero, <code>nActivos</code> coincide con la cantidad de celdas ocupadas y <code>nSalidas + nActivos</code> nunca supera 500. Cuarto, una placa activa aparece en una sola celda.</p>
+<p>Estas reglas se garantizan porque las tres matrices se actualizan siempre juntas dentro de la misma función, y porque antes de cada ingreso se busca la placa en toda la matriz.</p>
+<h2>Diagrama del Menú</h2>
+<div class="fig"><p class="tnum">Figura 2</p><p class="ttit">Estructura del Menú y Funciones que Invoca Cada Opción</p>
+<pre>  Configuración inicial: pisos (2-4), plazas (3-10)
+                     │
+                     ▼
+  ┌──────────────── MENÚ PRINCIPAL ────────────────┐
+  │ 01 Mapa ............ mostrarMapa()             │
+  │ 02 Ingreso ......... registrarIngreso()        │
+  │ 03 Salida .......... registrarSalida()         │
+  │                      └─ calcularTarifa()       │
+  │ 04 Buscar .......... buscarVehiculo()          │
+  │ 05 Mantenimiento ... administrarMantenimiento()│
+  │ 06 Ocupación ....... mostrarOcupacion()        │
+  │ 07 Historial ....... mostrarHistorial()        │
+  │ 08 Ranking ......... rankingCobros()           │
+  │ 09 Cierre .......... cierreDelDia()            │
+  │ 00 Terminar ........ fin del programa          │
+  └────────── tras cada opción vuelve al menú ─────┘</pre>
+<p class="nota"><i>Nota.</i> Elaboración propia.</p></div>
+<h2>Funciones Principales</h2>
+<p>El programa tiene 26 funciones además de <code>main</code>, agrupadas por responsabilidad. La lectura usa líneas completas y valida cada carácter, por lo que un texto, un valor vacío o un número fuera de rango produce un mensaje de error sin terminar el programa.</p>
+<div style="page-break-inside:avoid"><p class="tnum">Tabla 3</p><p class="ttit">Funciones del Programa Agrupadas por Responsabilidad</p><table><tr><th>Grupo</th><th>Funciones</th><th>Propósito</th></tr><tr><td>Lectura y validación</td><td><code>leerLinea, convertirEntero, validarEntero, leerEntero, recortar, aMayusculas, esPlacaValida</code></td><td>Leer datos de forma segura y validar placas y números</td></tr><tr><td>Horas</td><td><code>horaAMinutos, minutosAHora</code></td><td>Convertir HH:MM a minutos y viceversa</td></tr><tr><td>Tarifa</td><td><code>calcularHorasCobradas, calcularTarifa</code></td><td>Única implementación del cobro</td></tr><tr><td>Estado</td><td><code>inicializarEstacionamiento, buscarPlacaActiva, contarEnPiso, contarEstados</code></td><td>Inicializar, buscar y contar</td></tr><tr><td>Menú</td><td><code>mostrarMapa, registrarIngreso, registrarSalida, buscarVehiculo, administrarMantenimiento, mostrarOcupacion, mostrarHistorial, rankingCobros, cierreDelDia</code></td><td>Una función por opción</td></tr><tr><td>Programa</td><td><code>mostrarMenu, configurar, main</code></td><td>Configuración y ciclo del menú</td></tr></table></div>
+<h3>Registro de Ingreso</h3>
+<p>La función lee primero los cuatro datos y luego los valida en orden: capacidad, formato de placa, placa no activa, piso, plaza, hora y disponibilidad de la plaza. Leer todo antes de validar evita que, ante un error, las respuestas sobrantes se interpreten como opciones del menú. Solo si todo es válido se escriben las tres matrices y se incrementa <code>nActivos</code>.</p>
+<h3>Registro de Salida</h3>
+<p>La función busca la placa, exige que la hora de salida sea mayor a la de ingreso y calcula la duración y el cobro. Después escribe el registro en el historial e incrementa <code>nSalidas</code>, libera la celda (estado 0, placa vacía, hora −1) y decrementa <code>nActivos</code>.</p>
+<h3>Ocupación y Cierre</h3>
+<p>Las plazas operativas son el total menos las de mantenimiento, y la ocupación es ocupadas / operativas × 100. Si no hay plazas operativas se muestra "N/A" para evitar la división entre cero. Para elegir el piso más ocupado y el piso con más salidas solo se reemplaza el candidato cuando otro piso es estrictamente mayor, así que en un empate gana el piso menor.</p>
+<h3>Ranking de Cobros</h3>
+<p>El historial no se ordena, porque debe conservar su orden. En su lugar se ordena un arreglo de índices con el método de burbuja, comparando los cobros a los que apunta cada índice. La burbuja solo intercambia cuando el siguiente cobro es estrictamente mayor, por lo que es estable: los empates mantienen el orden original, como exige la consigna. Se muestran hasta cinco registros.</p>
+<h2>Complejidad</h2>
+<div style="page-break-inside:avoid"><p class="tnum">Tabla 4</p><p class="ttit">Costo Temporal de las Operaciones</p><table><tr><th>Operación</th><th>Costo</th><th>Observación</th></tr><tr><td>Buscar placa</td><td>O(P × Q)</td><td>Búsqueda secuencial; como máximo 40 celdas</td></tr><tr><td>Registrar ingreso</td><td>O(P × Q)</td><td>Dominado por la búsqueda de duplicados</td></tr><tr><td>Registrar salida</td><td>O(P × Q)</td><td>Búsqueda más escritura O(1) en el historial</td></tr><tr><td>Mapa y ocupación</td><td>O(P × Q)</td><td>Recorrido de la matriz activa</td></tr><tr><td>Historial y cierre</td><td>O(n)</td><td>n = salidas registradas</td></tr><tr><td>Ranking</td><td>O(n²)</td><td>Burbuja sobre el arreglo de índices</td></tr></table></div>
+<p>En la tabla, P es la cantidad de pisos, Q la cantidad de plazas por piso y n la cantidad de salidas. El espacio es fijo: 3 matrices de 40 celdas y 7 arreglos de 500 posiciones.</p>
+<h2>Pruebas</h2>
+<p>Se ejecutaron 13 pruebas con entradas guardadas en archivos de texto, lo que las hace reproducibles. Todas dieron el resultado esperado y además se ejecutaron con AddressSanitizer sin detectar accesos fuera de los límites de los arreglos. La evidencia completa está en la carpeta <code>pruebas/</code>.</p>
+<div style="page-break-inside:avoid"><p class="tnum">Tabla 5</p><p class="ttit">Resumen de las Pruebas Ejecutadas</p><table><tr><th>ID</th><th>Caso</th><th>Resultado obtenido</th></tr><tr><td>P01</td><td>Escenario base de la consigna (2 × 3)</td><td>Bs 5 y Bs 8; total Bs 13; media 50 min; ranking ABC123, XYZ777</td></tr><tr><td>P02</td><td>Piso 0, piso 5, plaza 7, piso no numérico</td><td>Rechazos con mensaje; matriz sin cambios</td></tr><tr><td>P03</td><td>Horas 24:10, 8:00 y 12:60</td><td>Rechazadas</td></tr><tr><td>P04</td><td>Placas vacía, AB-12, ABC, de 9 caracteres, con espacio</td><td>Rechazadas; ab12c aceptada como AB12C</td></tr><tr><td>P05</td><td>Salida sin ingreso, igual o anterior al ingreso</td><td>Rechazadas</td></tr><tr><td>P06</td><td>Mantenimiento en plaza ocupada</td><td>Rechazado; libre ↔ mantenimiento funciona</td></tr><tr><td>P07</td><td>Estacionamiento lleno y sin plazas operativas</td><td>100 %; luego N/A y no admite ingresos</td></tr><tr><td>P08</td><td>Historial vacío</td><td>Mensajes claros; media N/A</td></tr><tr><td>P09</td><td>Empates en ranking y pisos</td><td>Orden original y menor piso</td></tr><tr><td>P10</td><td>Repetir entradas y salidas</td><td>Matriz, contadores e historial sincronizados</td></tr><tr><td>P11</td><td>Bordes de tarifa (30, 60, 61, 121 min)</td><td>Bs 5, 5, 8 y 11</td></tr><tr><td>P12</td><td>Configuración inicial inválida</td><td>Se vuelve a pedir hasta un valor válido</td></tr><tr><td>P13</td><td>Regla de capacidad de 500</td><td>Ingreso rechazado; salida pendiente procesada</td></tr></table></div>
+<h2>Limitaciones</h2>
+<p>El sistema opera un solo día y no guarda información en archivos, así que los datos se pierden al cerrar. No admite estadías que pasen la medianoche, y las dimensiones del estacionamiento no pueden cambiarse durante la ejecución. Ante el primer dato inválido de un ingreso o una salida, la operación completa se rechaza y el usuario vuelve al menú.</p>
+<h2 class="np">Referencias</h2><div class="ref">
+<p>Cormen, T. H., Leiserson, C. E., Rivest, R. L. y Stein, C. (2022). <i>Introduction to algorithms</i> (4.ª ed.). MIT Press.</p>
+<p>International Organization for Standardization. (2020). <i>Programming languages — C++</i> (ISO/IEC Standard No. 14882:2020).</p>
+<p>Universidad Privada del Valle. (2026). <i>Proyecto integrador 01: CampusPark. Sistema de control de estacionamiento universitario</i> [Consigna de la asignatura Programación II].</p>
+</div></body></html>

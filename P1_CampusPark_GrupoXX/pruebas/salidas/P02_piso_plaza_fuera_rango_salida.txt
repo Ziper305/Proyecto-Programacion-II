@@ -1,0 +1,117 @@
+=== CONFIGURACION INICIAL ===
+Cantidad de pisos (2-4): 2
+Plazas por piso (3-10): 3
+Estacionamiento configurado: 2 pisos x 3 plazas.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA111
+Piso (1-2): 0
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 08:00
+  [ERROR] Piso fuera de rango (1 a 2).
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA111
+Piso (1-2): 1
+Plaza (1-3): 7
+Hora de ingreso (HH:MM): 08:00
+  [ERROR] Plaza fuera de rango (1 a 3).
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA111
+Piso (1-2): 5
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 08:00
+  [ERROR] Piso fuera de rango (1 a 2).
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 2
+
+--- REGISTRAR INGRESO ---
+Placa: AAA111
+Piso (1-2): x
+Plaza (1-3): 1
+Hora de ingreso (HH:MM): 08:00
+  [ERROR] Piso: 'x' no es un numero entero.
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 1
+
+=== MAPA DEL ESTACIONAMIENTO ===  (L=libre  O=ocupada  M=mantenimiento)
+            1   2   3
+ Piso 1:    L   L   L   | L=3 O=0 M=0
+ Piso 2:    L   L   L   | L=3 O=0 M=0
+
+========== CAMPUSPARK ==========
+ 01 Visualizar mapa
+ 02 Registrar ingreso
+ 03 Registrar salida
+ 04 Buscar vehiculo
+ 05 Administrar mantenimiento
+ 06 Estado de ocupacion
+ 07 Historial de salidas
+ 08 Ranking de cobros
+ 09 Cierre del dia
+ 00 Terminar
+Opcion: 0
+
+Programa terminado. Vehiculos activos: 0 | Salidas registradas: 0

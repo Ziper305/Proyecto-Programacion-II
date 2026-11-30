@@ -1,0 +1,55 @@
+1
+201
+1
+Falla electrica numero 201
+1
+1
+202
+1
+Falla electrica numero 202
+2
+1
+203
+1
+Falla electrica numero 203
+3
+1
+204
+1
+Falla electrica numero 204
+4
+2
+3
+2
+3
+2
+3
+2
+3
+9
+3
+202
+5
+3
+202
+1
+9
+3
+202
+1
+7
+203
+9
+11
+3
+204
+5
+7
+204
+4
+4
+4
+4
+9
+11
+0

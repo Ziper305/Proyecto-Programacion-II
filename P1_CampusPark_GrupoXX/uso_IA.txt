@@ -1,0 +1,15 @@
+DECLARACIÓN DE USO DE INTELIGENCIA ARTIFICIAL — CampusPark (Grupo XX)
+
+Herramienta utilizada: Claude (Anthropic), asistente de IA.
+
+Alcance de la asistencia:
+- Generación de una primera versión del código fuente (main.cpp, estacionamiento.h,
+  estacionamiento.cpp) a partir de la consigna oficial.
+- Redacción del README.md, del archivo de resultados de pruebas y de los archivos de
+  entrada de prueba.
+
+Trabajo y modificaciones realizados por el equipo:
+- [COMPLETAR: qué revisaron, qué cambiaron y qué partes explicará cada integrante]
+- [COMPLETAR: pruebas adicionales que ejecutaron por su cuenta]
+
+Todos los integrantes revisaron el código y están en condiciones de explicar cada función.

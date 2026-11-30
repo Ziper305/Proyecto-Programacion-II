@@ -1,0 +1,151 @@
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 1
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 6
+Descripcion (10-120 caracteres): Prueba BST ascendente 1
+Zona (1-7): 1
+  [OK] Incidencia 1 RECIBIDA (secuencia 1, zona 1 Biblioteca).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 2
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 6
+Descripcion (10-120 caracteres): Prueba BST ascendente 2
+Zona (1-7): 1
+  [OK] Incidencia 2 RECIBIDA (secuencia 2, zona 1 Biblioteca).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 3
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 6
+Descripcion (10-120 caracteres): Prueba BST ascendente 3
+Zona (1-7): 1
+  [OK] Incidencia 3 RECIBIDA (secuencia 3, zona 1 Biblioteca).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 4
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 6
+Descripcion (10-120 caracteres): Prueba BST ascendente 4
+Zona (1-7): 1
+  [OK] Incidencia 4 RECIBIDA (secuencia 4, zona 1 Biblioteca).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 5
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 6
+Descripcion (10-120 caracteres): Prueba BST ascendente 5
+Zona (1-7): 1
+  [OK] Incidencia 5 RECIBIDA (secuencia 5, zona 1 Biblioteca).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 6
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 6
+Descripcion (10-120 caracteres): Prueba BST ascendente 6
+Zona (1-7): 1
+  [OK] Incidencia 6 RECIBIDA (secuencia 6, zona 1 Biblioteca).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 7
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 6
+Descripcion (10-120 caracteres): Prueba BST ascendente 7
+Zona (1-7): 1
+  [OK] Incidencia 7 RECIBIDA (secuencia 7, zona 1 Biblioteca).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 11
+
+--- 11 DIAGNOSTICO ---
+  BST: 7 nodos, altura 7. Inorden: 1 2 3 4 5 6 7
+  Consistencia de estructuras: OK
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 0
+
+--- 00 SALIR ---
+  Liberacion de memoria:
+    Heap   : 0 referencias retiradas (arreglo liberado en el destructor)
+    Pila   : 0 nodos liberados
+    Cola   : 7 nodos liberados
+    BST    : 7 nodos liberados (sin borrar registros)
+    Lista  : 7 nodos/registros liberados

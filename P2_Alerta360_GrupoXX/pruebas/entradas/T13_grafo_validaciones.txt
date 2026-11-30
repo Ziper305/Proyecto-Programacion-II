@@ -1,0 +1,86 @@
+10
+5
+0
+10
+3
+5
+7
+10
+3
+6
+7
+10
+5
+7
+10
+1
+1
+301
+2
+Antena caida en el Estadio
+7
+2
+4
+5
+9
+10
+2
+1
+2
+0
+10
+2
+1
+2
+-3
+10
+4
+0
+0
+5
+10
+4
+1
+2
+3
+1
+302
+1
+corto
+3
+1
+303
+1
+Descripcion valida pero zona base
+0
+1
+304
+1
+Descripcion valida pero zona 8
+8
+1
+301
+1
+ID repetido para probar
+3
+1
+-5
+1
+ID negativo para probar
+3
+1
+305
+9
+Tipo fuera de rango
+3
+1
+306
+1
+Gravedad fuera de rango
+3
+2
+9
+9
+abc
+11
+0

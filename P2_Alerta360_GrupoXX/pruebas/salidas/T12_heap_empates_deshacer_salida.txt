@@ -1,0 +1,467 @@
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 201
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 1
+Descripcion (10-120 caracteres): Falla electrica numero 201
+Zona (1-7): 1
+  [OK] Incidencia 201 RECIBIDA (secuencia 1, zona 1 Biblioteca).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 202
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 1
+Descripcion (10-120 caracteres): Falla electrica numero 202
+Zona (1-7): 2
+  [OK] Incidencia 202 RECIBIDA (secuencia 2, zona 2 Laboratorios).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 203
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 1
+Descripcion (10-120 caracteres): Falla electrica numero 203
+Zona (1-7): 3
+  [OK] Incidencia 203 RECIBIDA (secuencia 3, zona 3 Coliseo).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 1
+
+--- 01 REGISTRAR INCIDENCIA ---
+ID (entero positivo): 204
+Tipo (1 Energia, 2 Red, 3 Equipo, 4 Clima, 5 Infraestructura, 6 Otro): 1
+Descripcion (10-120 caracteres): Falla electrica numero 204
+Zona (1-7): 4
+  [OK] Incidencia 204 RECIBIDA (secuencia 4, zona 4 Residencias).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 2
+
+--- 02 CLASIFICAR SIGUIENTE ---
+  ID 201 | RECIBIDA | tipo Energia | zona 1 (Biblioteca) | gravedad 0 | sec 1
+    "Falla electrica numero 201"
+Gravedad (1-5, 5 = mas urgente): 3
+  [OK] Incidencia 201 PENDIENTE con gravedad 3.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 2
+
+--- 02 CLASIFICAR SIGUIENTE ---
+  ID 202 | RECIBIDA | tipo Energia | zona 2 (Laboratorios) | gravedad 0 | sec 2
+    "Falla electrica numero 202"
+Gravedad (1-5, 5 = mas urgente): 3
+  [OK] Incidencia 202 PENDIENTE con gravedad 3.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 2
+
+--- 02 CLASIFICAR SIGUIENTE ---
+  ID 203 | RECIBIDA | tipo Energia | zona 3 (Coliseo) | gravedad 0 | sec 3
+    "Falla electrica numero 203"
+Gravedad (1-5, 5 = mas urgente): 3
+  [OK] Incidencia 203 PENDIENTE con gravedad 3.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 2
+
+--- 02 CLASIFICAR SIGUIENTE ---
+  ID 204 | RECIBIDA | tipo Energia | zona 4 (Residencias) | gravedad 0 | sec 4
+    "Falla electrica numero 204"
+Gravedad (1-5, 5 = mas urgente): 3
+  [OK] Incidencia 204 PENDIENTE con gravedad 3.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 9
+
+--- 09 LISTADOS E INDICADORES ---
+  -- Lista en orden de ingreso (adelante) --
+  ID 201 | PENDIENTE | tipo Energia | zona 1 (Biblioteca) | gravedad 3 | sec 1
+    "Falla electrica numero 201"
+  ID 202 | PENDIENTE | tipo Energia | zona 2 (Laboratorios) | gravedad 3 | sec 2
+    "Falla electrica numero 202"
+  ID 203 | PENDIENTE | tipo Energia | zona 3 (Coliseo) | gravedad 3 | sec 3
+    "Falla electrica numero 203"
+  ID 204 | PENDIENTE | tipo Energia | zona 4 (Residencias) | gravedad 3 | sec 4
+    "Falla electrica numero 204"
+  -- Lista en orden inverso (atras) --
+  ID 204 [PENDIENTE]
+  ID 203 [PENDIENTE]
+  ID 202 [PENDIENTE]
+  ID 201 [PENDIENTE]
+  -- Conteo por estado --
+  RECIBIDA  : 0
+  PENDIENTE : 4
+  ASIGNADA  : 0
+  RESUELTA  : 0
+  CANCELADA : 0
+  Total: 4 | en cola: 0 | en heap: 4 | pila deshacer: 0
+  -- Proximos 5 del heap (sin modificarlo) --
+  1. ID 201  gravedad 3  sec 1  zona 1
+  2. ID 202  gravedad 3  sec 2  zona 2
+  3. ID 203  gravedad 3  sec 3  zona 3
+  4. ID 204  gravedad 3  sec 4  zona 4
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 3
+
+--- 03 CAMBIAR GRAVEDAD ---
+ID: 202
+Nueva gravedad (1-5): 5
+  [OK] Gravedad de 202: 3 -> 5. Apilado (202,3).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 3
+
+--- 03 CAMBIAR GRAVEDAD ---
+ID: 202
+Nueva gravedad (1-5): 1
+  [OK] Gravedad de 202: 5 -> 1. Apilado (202,5).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 9
+
+--- 09 LISTADOS E INDICADORES ---
+  -- Lista en orden de ingreso (adelante) --
+  ID 201 | PENDIENTE | tipo Energia | zona 1 (Biblioteca) | gravedad 3 | sec 1
+    "Falla electrica numero 201"
+  ID 202 | PENDIENTE | tipo Energia | zona 2 (Laboratorios) | gravedad 1 | sec 2
+    "Falla electrica numero 202"
+  ID 203 | PENDIENTE | tipo Energia | zona 3 (Coliseo) | gravedad 3 | sec 3
+    "Falla electrica numero 203"
+  ID 204 | PENDIENTE | tipo Energia | zona 4 (Residencias) | gravedad 3 | sec 4
+    "Falla electrica numero 204"
+  -- Lista en orden inverso (atras) --
+  ID 204 [PENDIENTE]
+  ID 203 [PENDIENTE]
+  ID 202 [PENDIENTE]
+  ID 201 [PENDIENTE]
+  -- Conteo por estado --
+  RECIBIDA  : 0
+  PENDIENTE : 4
+  ASIGNADA  : 0
+  RESUELTA  : 0
+  CANCELADA : 0
+  Total: 4 | en cola: 0 | en heap: 4 | pila deshacer: 2
+  -- Proximos 5 del heap (sin modificarlo) --
+  1. ID 201  gravedad 3  sec 1  zona 1
+  2. ID 203  gravedad 3  sec 3  zona 3
+  3. ID 204  gravedad 3  sec 4  zona 4
+  4. ID 202  gravedad 1  sec 2  zona 2
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 3
+
+--- 03 CAMBIAR GRAVEDAD ---
+ID: 202
+Nueva gravedad (1-5): 1
+  [RECHAZADO] La gravedad ya es 1; no se registra cambio.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 7
+
+--- 07 CANCELAR ---
+ID: 203
+  [OK] Incidencia 203 CANCELADA y retirada del heap.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 9
+
+--- 09 LISTADOS E INDICADORES ---
+  -- Lista en orden de ingreso (adelante) --
+  ID 201 | PENDIENTE | tipo Energia | zona 1 (Biblioteca) | gravedad 3 | sec 1
+    "Falla electrica numero 201"
+  ID 202 | PENDIENTE | tipo Energia | zona 2 (Laboratorios) | gravedad 1 | sec 2
+    "Falla electrica numero 202"
+  ID 203 | CANCELADA | tipo Energia | zona 3 (Coliseo) | gravedad 3 | sec 3
+    "Falla electrica numero 203"
+  ID 204 | PENDIENTE | tipo Energia | zona 4 (Residencias) | gravedad 3 | sec 4
+    "Falla electrica numero 204"
+  -- Lista en orden inverso (atras) --
+  ID 204 [PENDIENTE]
+  ID 203 [CANCELADA]
+  ID 202 [PENDIENTE]
+  ID 201 [PENDIENTE]
+  -- Conteo por estado --
+  RECIBIDA  : 0
+  PENDIENTE : 3
+  ASIGNADA  : 0
+  RESUELTA  : 0
+  CANCELADA : 1
+  Total: 4 | en cola: 0 | en heap: 3 | pila deshacer: 2
+  -- Proximos 5 del heap (sin modificarlo) --
+  1. ID 201  gravedad 3  sec 1  zona 1
+  2. ID 204  gravedad 3  sec 4  zona 4
+  3. ID 202  gravedad 1  sec 2  zona 2
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 11
+
+--- 11 DIAGNOSTICO ---
+  BST: 4 nodos, altura 4. Inorden: 201 202 203 204
+  Consistencia de estructuras: OK
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 3
+
+--- 03 CAMBIAR GRAVEDAD ---
+ID: 204
+Nueva gravedad (1-5): 5
+  [OK] Gravedad de 204: 3 -> 5. Apilado (204,3).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 7
+
+--- 07 CANCELAR ---
+ID: 204
+  [OK] Incidencia 204 CANCELADA y retirada del heap.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 4
+
+--- 04 DESHACER GRAVEDAD ---
+  [RECHAZADO] Se descarta la entrada (204,3): la incidencia ya no esta PENDIENTE (CANCELADA).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 4
+
+--- 04 DESHACER GRAVEDAD ---
+  [OK] Deshecho: 202 vuelve de gravedad 1 a 5.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 4
+
+--- 04 DESHACER GRAVEDAD ---
+  [OK] Deshecho: 202 vuelve de gravedad 5 a 3.
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 4
+
+--- 04 DESHACER GRAVEDAD ---
+  [RECHAZADO] No hay correcciones para deshacer (pila vacia).
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 9
+
+--- 09 LISTADOS E INDICADORES ---
+  -- Lista en orden de ingreso (adelante) --
+  ID 201 | PENDIENTE | tipo Energia | zona 1 (Biblioteca) | gravedad 3 | sec 1
+    "Falla electrica numero 201"
+  ID 202 | PENDIENTE | tipo Energia | zona 2 (Laboratorios) | gravedad 3 | sec 2
+    "Falla electrica numero 202"
+  ID 203 | CANCELADA | tipo Energia | zona 3 (Coliseo) | gravedad 3 | sec 3
+    "Falla electrica numero 203"
+  ID 204 | CANCELADA | tipo Energia | zona 4 (Residencias) | gravedad 5 | sec 4
+    "Falla electrica numero 204"
+  -- Lista en orden inverso (atras) --
+  ID 204 [CANCELADA]
+  ID 203 [CANCELADA]
+  ID 202 [PENDIENTE]
+  ID 201 [PENDIENTE]
+  -- Conteo por estado --
+  RECIBIDA  : 0
+  PENDIENTE : 2
+  ASIGNADA  : 0
+  RESUELTA  : 0
+  CANCELADA : 2
+  Total: 4 | en cola: 0 | en heap: 2 | pila deshacer: 0
+  -- Proximos 5 del heap (sin modificarlo) --
+  1. ID 201  gravedad 3  sec 1  zona 1
+  2. ID 202  gravedad 3  sec 2  zona 2
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 11
+
+--- 11 DIAGNOSTICO ---
+  BST: 4 nodos, altura 4. Inorden: 201 202 203 204
+  Consistencia de estructuras: OK
+
+=============== ALERTA360 ===============
+ 01 Registrar           02 Clasificar siguiente
+ 03 Cambiar gravedad    04 Deshacer gravedad
+ 05 Asignar siguiente   06 Resolver
+ 07 Cancelar            08 Buscar por ID
+ 09 Listados            10 Gestionar rutas
+ 11 Diagnostico (BST / invariantes)
+ 00 Salir
+Opcion: 0
+
+--- 00 SALIR ---
+  Liberacion de memoria:
+    Heap   : 2 referencias retiradas (arreglo liberado en el destructor)
+    Pila   : 0 nodos liberados
+    Cola   : 0 nodos liberados
+    BST    : 4 nodos liberados (sin borrar registros)
+    Lista  : 4 nodos/registros liberados
